@@ -1,0 +1,9 @@
+{
+  "name": "express-vercel-file-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vercel-ready Express API serving JSON files as plain text",
+  "main": "api/index.js",
+  "scripts": {"start": "node api/index.js"},
+  "dependencies": {"express": "^5.1.0"}
+}
